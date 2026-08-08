@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Messages — JobHive</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <span class="logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M20 7h-3V5a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/></svg></span>
+      <span>JobHive</span>
+    </div>
+    <div class="sidebar-section-label">Main</div>
+    <a href="candidate-dashboard.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+      Dashboard
+    </a>
+    <a href="jobs.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      Find Jobs
+    </a>
+    <a href="applications.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      My Applications <span class="badge">6</span>
+    </a>
+    <a href="jobs.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+      Saved Jobs
+    </a>
+    <a href="messages.html" class="sidebar-link active">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      Messages <span class="badge">2</span>
+    </a>
+    <div class="sidebar-section-label">Account</div>
+    <a href="profile.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+      My Profile
+    </a>
+    <a href="#" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      Notifications
+    </a>
+    <a href="login.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+      Log Out
+    </a>
+    <div class="sidebar-user">
+      <div class="avatar-circle">TK</div>
+      <div class="sidebar-user-info"><b>Thandiwe Khumalo</b><span>Frontend Developer</span></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-left">
+        <button class="menu-toggle topbar-icon-btn" id="menuToggle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+        <h1>Messages</h1>
+        <span>Chat directly with employers about your applications.</span>
+      </div>
+      <div class="topbar-right">
+        <div class="avatar-circle" style="background:#14102B;">TK</div>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <div class="messages-layout">
+
+        <!-- CONVERSATION LIST -->
+        <div class="conv-list">
+          <div class="conv-search">
+            <div class="table-search" style="margin:0;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="text" placeholder="Search conversations...">
+            </div>
+          </div>
+
+          <div class="conv-item active unread" data-conv-name="Nova Technologies — HR Team">
+            <div class="company-logo" style="width:44px; height:44px; font-size:0.9rem;">NT</div>
+            <div class="conv-info">
+              <b>Nova Technologies</b>
+              <p>Great! We'd love to schedule a call this week...</p>
+            </div>
+            <span class="conv-time">2m ago</span>
+          </div>
+
+          <div class="conv-item unread" data-conv-name="Pixel Studio — Sarah (Recruiter)">
+            <div class="company-logo" style="width:44px; height:44px; font-size:0.9rem; background:var(--success-bg); color:var(--success);">PX</div>
+            <div class="conv-info">
+              <b>Pixel Studio</b>
+              <p>Your interview is confirmed for Aug 6 at 2 PM</p>
+            </div>
+            <span class="conv-time">1h ago</span>
+          </div>
+
+          <div class="conv-item" data-conv-name="FinCore Analytics — Talent Team">
+            <div class="company-logo" style="width:44px; height:44px; font-size:0.9rem; background:var(--info-bg); color:var(--info);">FC</div>
+            <div class="conv-info">
+              <b>FinCore Analytics</b>
+              <p>Thanks for applying! We'll review shortly.</p>
+            </div>
+            <span class="conv-time">2d ago</span>
+          </div>
+
+          <div class="conv-item" data-conv-name="Brandwave Agency — Hiring">
+            <div class="company-logo" style="width:44px; height:44px; font-size:0.9rem; background:#FFE4EE; color:var(--accent);">BR</div>
+            <div class="conv-info">
+              <b>Brandwave Agency</b>
+              <p>We've decided to move forward with...</p>
+            </div>
+            <span class="conv-time">5d ago</span>
+          </div>
+        </div>
+
+        <!-- CHAT PANEL -->
+        <div class="chat-panel">
+          <div class="chat-header">
+            <div class="company-logo" style="width:42px; height:42px; font-size:0.85rem;">NT</div>
+            <div>
+              <b id="chatHeaderName">Nova Technologies — HR Team</b>
+              <span>● Online</span>
+            </div>
+          </div>
+
+          <div class="chat-body" id="chatBody">
+            <div class="chat-bubble received">
+              Hi Thandiwe! Thanks for applying to the Senior Frontend Developer role.
+              <span class="chat-bubble-time">Yesterday, 10:20 AM</span>
+            </div>
+            <div class="chat-bubble sent">
+              Hi! Thank you for reaching out, I'm really excited about this opportunity.
+              <span class="chat-bubble-time">Yesterday, 10:45 AM</span>
+            </div>
+            <div class="chat-bubble received">
+              We reviewed your portfolio and we're impressed. Would you be available for a technical interview this week?
+              <span class="chat-bubble-time">Today, 09:02 AM</span>
+            </div>
+            <div class="chat-bubble sent">
+              Yes, absolutely! I'm flexible any day after 2 PM.
+              <span class="chat-bubble-time">Today, 09:15 AM</span>
+            </div>
+            <div class="chat-bubble received">
+              Great! We'd love to schedule a call this week — I'll send over some time slots shortly.
+              <span class="chat-bubble-time">Today, 09:18 AM</span>
+            </div>
+          </div>
+
+          <form class="chat-input-row" id="chatForm">
+            <input type="text" id="chatInput" placeholder="Type a message...">
+            <button type="submit" class="chat-send-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

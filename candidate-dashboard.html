@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — JobHive</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <span class="logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M20 7h-3V5a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/></svg></span>
+      <span>JobHive</span>
+    </div>
+    <div class="sidebar-section-label">Main</div>
+    <a href="candidate-dashboard.html" class="sidebar-link active">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+      Dashboard
+    </a>
+    <a href="jobs.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      Find Jobs
+    </a>
+    <a href="applications.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      My Applications <span class="badge">6</span>
+    </a>
+    <a href="jobs.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+      Saved Jobs
+    </a>
+    <a href="messages.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      Messages <span class="badge">2</span>
+    </a>
+    <div class="sidebar-section-label">Account</div>
+    <a href="profile.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+      My Profile
+    </a>
+    <a href="#" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      Notifications
+    </a>
+    <a href="login.html" class="sidebar-link">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+      Log Out
+    </a>
+    <div class="sidebar-user">
+      <div class="avatar-circle">TK</div>
+      <div class="sidebar-user-info"><b>Thandiwe Khumalo</b><span>Frontend Developer</span></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-left">
+        <button class="menu-toggle topbar-icon-btn" id="menuToggle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+        <h1>Welcome back, Thandiwe 👋</h1>
+        <span>Here's an overview of your job search.</span>
+      </div>
+      <div class="topbar-right">
+        <button class="topbar-icon-btn"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span class="dot"></span></button>
+        <div class="avatar-circle" style="background:#14102B;">TK</div>
+      </div>
+    </div>
+
+    <div class="page-content">
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-card-top"><div class="stat-icon purple"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><span class="stat-trend up">↑ 2</span></div>
+          <div class="stat-label">Applications Sent</div>
+          <div class="stat-value">6</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-top"><div class="stat-icon teal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div></div>
+          <div class="stat-label">Interviews Scheduled</div>
+          <div class="stat-value">2</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-top"><div class="stat-icon orange"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div></div>
+          <div class="stat-label">Saved Jobs</div>
+          <div class="stat-value">14</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-top"><div class="stat-icon pink"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg></div></div>
+          <div class="stat-label">Profile Views</div>
+          <div class="stat-value">48</div>
+        </div>
+      </div>
+
+      <div class="dash-grid">
+        <div class="panel">
+          <div class="panel-header">
+            <h3>Recommended For You</h3>
+            <a href="jobs.html">View all →</a>
+          </div>
+
+          <div class="job-card" style="margin-bottom:14px;" data-job-card>
+            <div class="job-card-top">
+              <div class="company-logo" style="background:var(--success-bg); color:var(--success);">PX</div>
+              <div class="job-card-info"><h3><a href="job-detail.html">Product Designer</a></h3><div class="company-name">Pixel Studio</div></div>
+              <button class="bookmark-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button>
+            </div>
+            <div class="job-card-tags"><span class="job-tag remote">Hybrid</span><span class="job-tag type">Full-time</span></div>
+            <div class="job-card-bottom">
+              <div class="job-card-meta"><span>Johannesburg</span><span>92% Match</span></div>
+              <span class="job-salary">R32k - R42k</span>
+            </div>
+          </div>
+
+          <div class="job-card" data-job-card>
+            <div class="job-card-top">
+              <div class="company-logo">NT</div>
+              <div class="job-card-info"><h3><a href="job-detail.html">Frontend Engineer</a></h3><div class="company-name">Nova Technologies</div></div>
+              <button class="bookmark-btn active"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button>
+            </div>
+            <div class="job-card-tags"><span class="job-tag remote">Remote</span><span class="job-tag type">Full-time</span></div>
+            <div class="job-card-bottom">
+              <div class="job-card-meta"><span>Cape Town</span><span>88% Match</span></div>
+              <span class="job-salary">R45k - R60k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header"><h3>Application Status</h3></div>
+          <div class="chart-wrap sm"><canvas id="appStatusChart"></canvas></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Recent Applications</h3>
+          <a href="applications.html">View all →</a>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Job</th><th>Company</th><th>Applied On</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><div class="applicant-info"><div class="company-logo" style="width:36px; height:36px; font-size:0.85rem;">NT</div><div><b>Backend Engineer</b></div></div></td>
+                <td>Nova Technologies</td>
+                <td>Aug 2, 2026</td>
+                <td><span class="badge-pill purple">Applied</span></td>
+              </tr>
+              <tr>
+                <td><div class="applicant-info"><div class="company-logo" style="width:36px; height:36px; font-size:0.85rem; background:var(--success-bg); color:var(--success);">PX</div><div><b>Product Designer</b></div></div></td>
+                <td>Pixel Studio</td>
+                <td>Jul 29, 2026</td>
+                <td><span class="badge-pill info">Interview</span></td>
+              </tr>
+              <tr>
+                <td><div class="applicant-info"><div class="company-logo" style="width:36px; height:36px; font-size:0.85rem; background:var(--info-bg); color:var(--info);">FC</div><div><b>Data Analyst</b></div></div></td>
+                <td>FinCore Analytics</td>
+                <td>Jul 24, 2026</td>
+                <td><span class="badge-pill success">Shortlisted</span></td>
+              </tr>
+              <tr>
+                <td><div class="applicant-info"><div class="company-logo" style="width:36px; height:36px; font-size:0.85rem; background:#FFE4EE; color:var(--accent);">BR</div><div><b>Marketing Manager</b></div></div></td>
+                <td>Brandwave Agency</td>
+                <td>Jul 18, 2026</td>
+                <td><span class="badge-pill danger">Rejected</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
